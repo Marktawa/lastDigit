@@ -1,0 +1,106 @@
+# Last Digit using Go
+
+## Sections
+- Introduction
+- Prerequisites
+- First Steps
+- Conclusion
+
+## Introduction
+
+Finding the last digit of an integer is an interesting problem to solve for beginners at coding.
+
+To illustrate the problem, let's say a user enters a number like `385`, the program should return `5`. Or a number like `9`, the program should return `9`.
+
+**Example 1:**
+
+```
+Input: num = 87
+Output: 7
+```
+
+**Example 2:**
+
+```
+Input: num = 2
+Output: 2
+```
+
+**Constraints:**
+- `0 <= num <= 2^31 - 1` that is positive integers only
+
+## Prerequisites
+
+To follow along with the article you need to have a programming background. This article uses the Go programming language so knowledge of Go will help out. You can familiarise yourself with the language by visiting the [Go Tour page](https://go.dev/tour).
+
+Knowledge of Mathematics and Logic concepts also helps. The article mostly uses mathematical concepts to approach the problem.
+
+You can test the code locally if you have Go installed. If not, you can [download and install Go](https://go.dev). Another way is to use an online tool like [the Go Playground](https://go.dev/play).
+
+## First Steps
+
+<!-- Clarify what you mean by last digit of a number. Illustration pointing to the last digit -->
+
+The first step we will take is to think about the formula that finds the last digit of an integer.
+
+The first thing that comes to my mind is making use of the `%` (pronounced modulo) operator. This gives the remainder when you divide a number by another number. For example, `5 / 2 = 2 remainder 1`. Therefore `5 % 2 = 1`.
+
+Now, if you find the modulo when a number is divided by 10, the answer you get is always the last digit of that number.
+
+<!-- Look for supporting theorems -->
+
+Thus:
+
+```
+89 % 10 = 9
+2 % 10 = 2
+23005 % 10 = 5
+```
+
+To test this in Golang, we can create a program that returns the last digit of a number by finding the modulo 10 of the given number.
+
+```go
+// Find last digit
+package main
+
+import "fmt"
+
+func lastDigit(num int) int {
+    return num%10
+}
+
+func main() {
+    fmt.Println(lastDigit(58))
+}
+```
+
+If you run this code, it should return the digit `8` which is the last digit of the number `58`.
+
+<!-- Add screenshot -->
+
+### Make the program use user input
+
+We can turn it up a notch by making the program use user input instead of hardcoded numbers like in the previous example.
+
+```go
+package main
+
+import "fmt"
+
+func lastDigit(num int) {
+    return num%10
+}
+
+func main() {
+    var n int
+    fmt.Print("Enter an integer: ")
+    fmt.Scan(&n)
+    fmt.Println(lastDigit(n))
+}
+```
+
+Run this program and you will see the statement `Enter an integer: `.Seeing this, you should enter a whole number between 0 and 2147483647.<!-- or 0 and 9223372036854775807 if you are using a 64 bit system. -->
+
+The last digit of the number you entered is then returned.
+
+<!-- Add screeenshot -->
