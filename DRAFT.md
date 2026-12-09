@@ -41,6 +41,16 @@ You can test the code locally if you have Go installed. If not, you can [downloa
 
 <!-- Clarify what you mean by last digit of a number. Illustration pointing to the last digit -->
 
+Before we begin, it is important to clarify what is meant by the last digit. The last digit of a number is the right most digit of the number.
+
+![Last digit of a number](https://raw.githubusercontent.com/Marktawa/lastDigit/refs/heads/main/lastdigit.png)
+
+```
+  3   8   5
+          ↑
+     last digit
+```
+
 The first step we will take is to think about the formula that finds the last digit of an integer.
 
 The first thing that comes to my mind is making use of the `%` (pronounced modulo) operator. This gives the remainder when you divide a number by another number. For example, `5 / 2 = 2 remainder 1`. Therefore `5 % 2 = 1`.
