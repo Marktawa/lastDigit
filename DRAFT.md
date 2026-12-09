@@ -87,7 +87,7 @@ package main
 
 import "fmt"
 
-func lastDigit(num int) {
+func lastDigit(num int) int {
     return num%10
 }
 
