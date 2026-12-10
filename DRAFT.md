@@ -1,5 +1,4 @@
-# Last Digit using Go
-<!-- Potential Title: Find the last digit of an integer -->
+# Find the last digit of an integer -->
 
 <!--
 ## Sections
