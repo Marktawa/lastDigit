@@ -83,8 +83,14 @@ Thus:
 
 ## Code
 
-To test this in Golang, we can create a program that returns the last digit of a number by finding the modulo 10 of the given number.
+To test this theory in Golang, we can create a program that returns the last digit of a number by finding the modulo 10 of the given number.
 
+Create a file named `main.go` to store your code.
+```sh
+touch main.go
+```
+
+Add the following code to `main.go`:
 ```go
 // Find last digit
 package main
@@ -100,7 +106,13 @@ func main() {
 }
 ```
 
-If you run this code, it should return the digit `8` which is the last digit of the number `58`.
+Run this code:
+```sh
+go run main.go
+```
+
+
+It should return the digit `8` which is the last digit of the number `58`.
 
 <!-- Add screenshot -->
 
@@ -134,6 +146,3 @@ Enter an integer: 7089
 9
 ```
 
-The last digit of the number you entered is then returned.
-
-<!-- Add screeenshot -->
