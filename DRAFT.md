@@ -1,4 +1,4 @@
-# Find the last digit of an integer -->
+# Find the last digit of an integer
 
 <!--
 ## Sections
@@ -145,3 +145,8 @@ Enter an integer: 7089
 9
 ```
 
+## Conclusion
+
+In this article, we learned how to find the last digit of an integer in Go. The key idea is that taking a number modulo 10 always gives its last digit. This works because any integer can be written as `n = 10 × q + r`, where every digit except the last contributes a multiple of 10, leaving the last digit as the remainder `r`.
+
+We then put the theory into practice with a small `lastDigit` function that returns `num % 10`. We first tested it with a hardcoded value, then extended the program to read a number from the user.
