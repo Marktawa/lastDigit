@@ -1,10 +1,13 @@
 # Last Digit using Go
+<!-- Potential Title: Find the last digit of an integer -->
 
+<!--
 ## Sections
 - Introduction
 - Prerequisites
 - First Steps
 - Conclusion
+-->
 
 ## Introduction
 
@@ -37,7 +40,7 @@ Knowledge of Mathematics and Logic concepts also helps. The article mostly uses 
 
 You can test the code locally if you have Go installed. If not, you can [download and install Go](https://go.dev). Another way is to use an online tool like [the Go Playground](https://go.dev/play).
 
-## First Steps
+## Theory
 
 <!-- Clarify what you mean by last digit of a number. Illustration pointing to the last digit -->
 
@@ -58,6 +61,17 @@ The first thing that comes to my mind is making use of the `%` (pronounced modul
 Now, if you find the modulo when a number is divided by 10, the answer you get is always the last digit of that number.
 
 <!-- Look for supporting theorems -->
+Why does this work? Any number can be written in the form
+`n = 10 × q + r`, where `0 ≤ r < 10` (this is the
+[division algorithm](https://en.wikipedia.org/wiki/Euclidean_division)).
+Every digit except the last sits in a tens, hundreds, or higher place, so it contributes a multiple of 10. For example:
+
+```
+385 = 10 × 38 + 5
+```
+
+The remainder `r` is exactly the last digit.
+
 
 Thus:
 
@@ -66,6 +80,8 @@ Thus:
 2 % 10 = 2
 23005 % 10 = 5
 ```
+
+## Code
 
 To test this in Golang, we can create a program that returns the last digit of a number by finding the modulo 10 of the given number.
 
@@ -109,7 +125,14 @@ func main() {
 }
 ```
 
-Run this program and you will see the statement `Enter an integer: `.Seeing this, you should enter a whole number between 0 and 2147483647.<!-- or 0 and 9223372036854775807 if you are using a 64 bit system. -->
+Run this program and you will see the statement `Enter an integer: `.Seeing this, you should enter a whole number between 0 and 2147483647. <!-- or 0 and 9223372036854775807 if you are using a 64 bit system. -->
+
+The last digit of the number you entered is then returned.
+
+```
+Enter an integer: 7089
+9
+```
 
 The last digit of the number you entered is then returned.
 
